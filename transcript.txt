@@ -1,0 +1,34 @@
+Twenty-four people ask for food.
+You have twenty-four portions of beans.
+Twelve people have no way to open a can,
+and only ten portions come in pouches.
+In Ukraine, power cuts can leave families without a working kitchen.
+The World Food Programme distributes ready-to-eat rations there.
+Packlight brings that distinction to the volunteer at the packing table.
+Here’s a fictional shift. Count requests by equipment. No names needed.
+Read each label. Does this food need a stove?
+Can you open it by hand?
+Pack one staple, one protein, and one fruit or vegetable.
+If kitchens go first and take the first usable items,
+only twelve requests get filled here. That’s a worst case.
+Across all shelf and group orders, this simple method averages nearly eighteen.
+Packlight always fills twenty-two on this example.
+It starts with people who have the fewest tools.
+Tins go to people with openers. Rice goes to working kitchens.
+Ask for two more bags of ready-to-eat beans.
+Now all twenty-four requests fit.
+Now the power fails.
+Four kitchens lose their stoves.
+The rice is still on the shelf, but nobody can cook it.
+Coverage drops to twenty.
+Four packs of crispbread close that gap without fuel.
+The packing list groups identical parcels into batches and shows leftovers.
+Print it, or switch to Ukrainian.
+After the first load, the planner works offline.
+At handoff, check allergies, portions and preferences. Offer swaps.
+The code matched an exhaustive search in thirteen thousand eight hundred and twenty-four small cases.
+That checks the math.
+A field trial still needs to measure what people can actually use.
+Next, invite one pantry to try two mock shifts with the same inventory.
+Count unusable items and time each run, before testing with willing recipients.
+mio525.github.io/packlight/    •    HackTheCure 2026    •    AI-assisted project and narration
