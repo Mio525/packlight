@@ -4,7 +4,7 @@
 
 [Try Packlight](https://mio525.github.io/packlight/) · [Volunteer pilot sheet](PILOT.md) · [Read the demo](transcript.txt)
 
-HackTheCure 2026 · Nutrition & Food Security and Environmental Development · Solo entry
+HackTheCure 2026 · Nutrition & Food Security · Solo entry
 
 ![Example shift in Packlight](preview.png)
 
@@ -66,6 +66,6 @@ The first test independently enumerates feasible assignments for 512 binary stoc
 
 ## Credits and limits
 
-Built from scratch during HackTheCure, starting December 29, 2026. One human entrant requested an automated competition project and approved the solo entry and tracks. OpenAI Codex developed the concept, researched sources, wrote the code, designed the interface and illustration, drafted the Ukrainian and English text, ran the tests and produced the submission materials. The video uses synthetic narration from OpenAI Sound and real interface captures. No AI service runs in the planner. The local [Onest font](Onest-LICENSE.txt) is distributed under the SIL Open Font License.
+Built from scratch during HackTheCure, starting December 29, 2026. One human entrant requested an automated competition project and approved the solo entry and Nutrition & Food Security track. OpenAI Codex developed the concept, researched sources, wrote the code, designed the interface and illustration, drafted the Ukrainian and English text, ran the tests and produced the submission materials. The video uses synthetic narration from OpenAI Sound and real interface captures. No AI service runs in the planner. The local [Onest font](Onest-LICENSE.txt) is distributed under the SIL Open Font License.
 
 Use human review for allergies, diet, quantity, storage, food safety and cultural fit. Never treat an unfilled request as a reason to refuse aid.
